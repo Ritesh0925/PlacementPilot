@@ -1,0 +1,99 @@
+﻿* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080d19;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 30px 8%;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h2 {
+  color: #60a5fa;
+  font-size: 26px;
+}
+
+nav span {
+  color: #94a3b8;
+}
+
+main {
+  margin-top: 130px;
+  max-width: 850px;
+}
+
+.tag {
+  color: #60a5fa;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-size: 65px;
+  line-height: 1.2;
+}
+
+h1 span {
+  color: #60a5fa;
+}
+
+.description {
+  color: #94a3b8;
+  font-size: 18px;
+  line-height: 1.7;
+  margin: 25px 0;
+  max-width: 600px;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 15px 28px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 65px;
+}
+
+.features div {
+  background: #172033;
+  padding: 18px;
+  border-radius: 8px;
+  color: #cbd5e1;
+}
+
+.backend-status {
+  margin-top: 35px;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.online {
+  color: #22c55e;
+  margin-right: 8px;
+}
+
+.offline {
+  color: #ef4444;
+  margin-right: 8px;
+}
