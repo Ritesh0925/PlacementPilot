@@ -32,7 +32,6 @@ nav span {
 
 main {
   margin-top: 130px;
-  max-width: 850px;
 }
 
 .tag {
@@ -54,7 +53,7 @@ h1 span {
   color: #94a3b8;
   font-size: 18px;
   line-height: 1.7;
-  margin: 25px 0;
+  margin: auto;
   max-width: 600px;
 }
 
@@ -66,10 +65,12 @@ button {
   border-radius: 8px;
   font-size: 16px;
   cursor: pointer;
+  margin: 5px;
 }
 
 .features {
   display: flex;
+  justify-content: center;
   flex-wrap: wrap;
   gap: 15px;
   margin-top: 65px;
