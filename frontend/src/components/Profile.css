@@ -1,0 +1,49 @@
+
+.profile-container {
+  max-width: 650px;
+  margin-top: 35px;
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #334155;
+}
+
+.profile-container h2 {
+  margin-bottom: 10px;
+}
+
+.profile-container p {
+  color: #94a3b8;
+  margin-bottom: 25px;
+}
+
+.profile-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.profile-container label {
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.profile-container input,
+.profile-container select {
+  padding: 12px;
+  border-radius: 7px;
+  border: 1px solid #475569;
+  background: #0f172a;
+  color: white;
+  font-size: 14px;
+}
+
+.profile-container button {
+  background: #2563eb;
+  color: white;
+  padding: 13px;
+  border: none;
+  border-radius: 7px;
+  margin-top: 15px;
+  cursor: pointer;
+}
